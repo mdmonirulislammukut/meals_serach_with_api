@@ -1,0 +1,35 @@
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.style1 {
+    color: orange;
+}
+
+input {
+    padding: 8px;
+    margin: 10px;
+}
+
+button {
+    padding: 8px 15px;
+    background-color: orange;
+    color: black;
+    border: none;
+    cursor: pointer;
+}
+
+.innerStyle {
+    border: 1px solid white;
+    margin: 15px auto;
+    padding: 15px;
+    width: 300px;
+}
+
+.innerStyle img {
+    width: 250px;
+    margin-top: 10px;
+}
